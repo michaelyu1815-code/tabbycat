@@ -35,3 +35,134 @@
 .ui-helper-hidden-accessible {
   display: none; // Remove when jquery UI is removed
 }
+
+
+// Public pages follow the system theme; printing and staff interfaces retain
+// their existing palette. Bootstrap 4 has no native color-mode support.
+@media screen and (prefers-color-scheme: dark) {
+  .public-theme {
+    color-scheme: dark;
+    color: #e4e7ec;
+    background-color: #15181e;
+
+    a {
+      color: #c5a6ff;
+    }
+
+    a:hover,
+    a:focus {
+      color: #e2d0ff;
+    }
+
+    .card,
+    .table,
+    thead,
+    .thead,
+    .navbar-light,
+    .dropdown-menu,
+    .modal-content,
+    .list-group-item {
+      color: #e4e7ec;
+      background-color: #22262e;
+      border-color: #48515e;
+    }
+
+    .table {
+      th,
+      td,
+      thead th,
+      tbody + tbody {
+        border-color: #48515e;
+      }
+
+      > tbody > tr:hover td {
+        background-color: #303844;
+      }
+
+      &.hide-hover > tbody > tr:hover td {
+        background-color: transparent;
+      }
+    }
+
+    .table-striped tbody tr:nth-of-type(odd) {
+      background-color: #282e38;
+    }
+
+    .navbar-light {
+      .navbar-brand,
+      .navbar-nav .nav-link,
+      .navbar-nav .active > .nav-link,
+      .navbar-nav .show > .nav-link {
+        color: #e4e7ec;
+      }
+
+      .navbar-toggler {
+        border-color: #788395;
+      }
+
+      .navbar-toggler-icon {
+        filter: invert(1);
+      }
+    }
+
+    .dropdown-item,
+    .navbar .dropdown-menu .dropdown-item,
+    .footer a {
+      color: #c5a6ff;
+    }
+
+    .dropdown-item:hover,
+    .dropdown-item:focus {
+      color: #e4e7ec;
+      background-color: #303844;
+    }
+
+    .dropdown-divider,
+    .modal-header,
+    .modal-footer,
+    hr {
+      border-color: #48515e;
+    }
+
+    .form-control,
+    .custom-select {
+      color: #e4e7ec;
+      background-color: #22262e;
+      border-color: #788395;
+
+      &::placeholder {
+        color: #b2bac7;
+      }
+    }
+
+    .text-muted {
+      color: #b2bac7 !important;
+    }
+
+    .text-body,
+    .text-dark {
+      color: #e4e7ec !important;
+    }
+
+    .text-primary {
+      color: #c5a6ff !important;
+    }
+
+    .bg-white,
+    .bg-light {
+      background-color: #22262e !important;
+    }
+
+    .btn-light,
+    .btn-outline-dark {
+      color: #e4e7ec;
+      background-color: #303844;
+      border-color: #788395;
+    }
+
+    .close {
+      color: #e4e7ec;
+      text-shadow: none;
+    }
+  }
+}
